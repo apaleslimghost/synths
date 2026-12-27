@@ -99,6 +99,16 @@ header {
 	}
 }
 
+.callout {
+	border-radius: 1rem;
+	background: linear-gradient(127deg, rgba(86, 35, 174, 1) 4%, rgba(186, 12, 152, 1) 100%);
+	text-align: center;
+	color: rgb(48,245,219);
+	font-weight: 900;
+	font-size: 2rem;
+	padding: 1rem;
+}
+
 a {
 	&:link, &:visited {
 		color: inherit;
