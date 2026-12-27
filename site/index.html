@@ -4,6 +4,10 @@ permalink: /
 
 {% assign sections = site.pages | where_exp: "page", "page.name contains '.md'" | group_by_exp: "page", "page.path | split: '/' | reverse | slice: 2 | join: ''" %}
 
+<heading class="callout">
+	the Pale Slim Ghost Synthesisers store is now closed. email <a href="mailto:synths@ghost.computer">synths@ghost.computer</a> to find out what's next.
+</heading>
+
 {% for section in sections %}
 	{% if section.name != "" %}
 		<section>
